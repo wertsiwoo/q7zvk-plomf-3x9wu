@@ -1,0 +1,4 @@
+Map data (c) OpenStreetMap contributors (ODbL, openstreetmap.org/copyright), Overture Maps Foundation
+Open data OA-23040, OA-15964, OA-15064
+Lettering: Fraunces (SIL Open Font License)
+All images are renders of an own 3D model.
